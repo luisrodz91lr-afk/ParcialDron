@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ParcialDron")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+582878482ea0fb7e43631680ffa5a1bb8e26270a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a5d5186ad25f15774cd1f762314b1b67afce7dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("ParcialDron")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ParcialDron")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
