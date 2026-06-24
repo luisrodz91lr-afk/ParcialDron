@@ -32,7 +32,6 @@ Console.WriteLine("Solución: " + ok);
 // =======================================================
 // PARTE E - INTERFAZ Y SALIDA POR CONSOLA
 // =======================================================
-
 if (ok)
 { // Mostrar la matriz del recorrido
     // 🔴 CONSIGNA: mostrar recorrido en consola

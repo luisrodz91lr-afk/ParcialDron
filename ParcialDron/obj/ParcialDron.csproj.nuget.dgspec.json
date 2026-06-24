@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\ParcialDron.csproj": {}
+    "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\ParcialDron.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\ParcialDron.csproj": {
+    "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\ParcialDron.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\ParcialDron.csproj",
+        "projectUniqueName": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\ParcialDron.csproj",
         "projectName": "ParcialDron",
-        "projectPath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\ParcialDron.csproj",
+        "projectPath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\ParcialDron.csproj",
         "packagesPath": "C:\\Users\\Estudiante\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\obj\\",
+        "outputPath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Estudiante\\AppData\\Roaming\\NuGet\\NuGet.Config"

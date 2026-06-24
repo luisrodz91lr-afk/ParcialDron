@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "MEyqB3x/hOQ=",
+  "dgSpecHash": "8CW1L10f6Ko=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\parcialdron\\ParcialDron.csproj",
+  "projectFilePath": "C:\\Users\\Estudiante\\OneDrive\\Escritorio\\ParcialDron\\ParcialDron\\ParcialDron.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Estudiante\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.9\\microsoft.extensions.configuration.10.0.9.nupkg.sha512",
     "C:\\Users\\Estudiante\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.9\\microsoft.extensions.configuration.abstractions.10.0.9.nupkg.sha512",
